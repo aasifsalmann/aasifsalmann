@@ -1,7 +1,7 @@
 <p align="center"><img src="header.svg" width="100%" alt="Salman Asif, Data Science + AI Engineering at Penn State"></p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/salman-asif145/"><img src="https://img.shields.io/badge/LinkedIn-333333" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/salmanaasif/"><img src="https://img.shields.io/badge/LinkedIn-333333" alt="LinkedIn"></a>
 <a href="https://walk-psu-nittany-ai.vercel.app"><img src="https://img.shields.io/badge/WalkPSU-333333" alt="WalkPSU"></a>
 </p>
 
