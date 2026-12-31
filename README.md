@@ -22,6 +22,7 @@ I graduate in May 2027 and I'm looking for full-time data analyst or analytics e
 | Project | What it does |
 |---|---|
 | **[WalkPSU](https://github.com/srivkl1/WalkPSU-NittanyAI)** · [live app](https://walk-psu-nittany-ai.vercel.app) | Live map of Penn State campus events, with 18,000 visits |
+| **[Nursing Home Risk Model](https://github.com/aasifsalmann/nursing-home-risk)** | Predicts which U.S. nursing homes will have a serious violation at their next inspection |
 
 ---
 
@@ -38,8 +39,23 @@ Students find events, walk there and check in. Clubs see how many people came, a
 
 ---
 
+### [Nursing Home Risk Model](https://github.com/aasifsalmann/nursing-home-risk) — which homes should inspectors check first?
+
+It uses public Medicare inspection, complaint and staffing records. I wrote down the test rules first, then scored the model once on 7,437 inspections from 2026.
+
+- Flagging 10% of homes in each state caught 19.5% of serious violations, against 14.2% using the last inspection alone
+- Nationally, it did not clearly beat simply using each state's past rate
+- Serious violation rates ran from 1.1% in Arizona to 33.6% in Utah, and home size and staffing explained little of the gap
+- A three-page Power BI dashboard shows which homes to check first, state gaps and what the model gets wrong
+
+<a href="https://github.com/aasifsalmann/nursing-home-risk#dashboard"><img src="https://raw.githubusercontent.com/aasifsalmann/nursing-home-risk/main/docs/images/state_gaps.jpg" width="100%" alt="Dashboard page showing serious violation rates by state"></a>
+
+`SQL (DuckDB)` `Python` `pandas` `scikit-learn` `Power BI`
+
+---
+
 ## Tools
 
 **Languages:** Python, SQL, R, TypeScript  
-**Data:** pandas, scikit-learn, PostgreSQL  
+**Data:** pandas, scikit-learn, PostgreSQL, DuckDB  
 **Reporting:** Power BI, Excel
